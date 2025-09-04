@@ -1,0 +1,43 @@
+.users {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  max-width: 800px;
+  margin: 100px auto;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid;
+  padding: 20px;
+}
+
+.user-name {
+  display: flex;
+  column-gap: 10px;
+  align-items: center;
+}
+
+.user-name img {
+  width: 50px;
+  height: 50px;
+}
+
+.user-name h1 {
+  margin: 0;
+}
+
+.btns {
+  display: flex;
+  column-gap: 20px;
+}
+
+.btns button:first-child {
+  background-color: red;
+}
+
+.btns button:last-child {
+  background-color: green;
+}
